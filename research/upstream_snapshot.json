@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Scalable fuzzing infrastructure.",
+    "nameWithOwner": "google/clusterfuzz",
+    "stargazerCount": 5557,
+    "updatedAt": "2026-04-27T12:14:35Z",
+    "url": "https://github.com/google/clusterfuzz"
+  },
+  "issues": [
+    {
+      "number": 5230,
+      "title": "insecurity threats",
+      "url": "https://github.com/google/clusterfuzz/issues/5230"
+    },
+    {
+      "number": 5228,
+      "title": "Hacked",
+      "url": "https://github.com/google/clusterfuzz/issues/5228"
+    },
+    {
+      "number": 5217,
+      "title": "Large repro cases are missing tgz file extensions",
+      "url": "https://github.com/google/clusterfuzz/issues/5217"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 5255,
+      "title": "Override centipede default rss_limit_mb for Google/chromium targets",
+      "url": "https://github.com/google/clusterfuzz/pull/5255"
+    },
+    {
+      "number": 5253,
+      "title": "Update CHROME_CHECK_FAILURE_REGEX to match new format.",
+      "url": "https://github.com/google/clusterfuzz/pull/5253"
+    },
+    {
+      "number": 5252,
+      "title": "[BlackboxAudit] Only update fuzzer.source when creating a fuzzer",
+      "url": "https://github.com/google/clusterfuzz/pull/5252"
+    }
+  ]
+}

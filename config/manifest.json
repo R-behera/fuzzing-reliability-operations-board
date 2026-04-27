@@ -1,0 +1,69 @@
+{
+  "slug": "fuzzing-reliability-operations-board",
+  "title": "Fuzzing Reliability Operations Board",
+  "industry": "reliability engineering",
+  "problem": "Reliability and security engineers need an operator board that turns fuzzing signal into release decisions, recurring defect patterns, and escalation actions.",
+  "upstream": "google/clusterfuzz",
+  "upstream_url": "https://github.com/google/clusterfuzz",
+  "upstream_description": "Scalable fuzzing infrastructure.",
+  "upstream_stars": 5557,
+  "upstream_updated_at": "2026-04-27T12:14:35Z",
+  "theme": {
+    "bg": "#04070d",
+    "surface": "#0d1320",
+    "ink": "#edf4ff",
+    "muted": "#8d9cb7",
+    "accent": "#6ea8ff",
+    "accent2": "#59ffd1"
+  },
+  "scene": "orbital-grid",
+  "pages_url": "https://r-behera.github.io/fuzzing-reliability-operations-board/",
+  "kpis": [
+    {
+      "label": "Upstream stars",
+      "value": "5557",
+      "note": "Signal of source maturity"
+    },
+    {
+      "label": "Issue sample",
+      "value": "3",
+      "note": "Open issues reviewed while shaping the derivative"
+    },
+    {
+      "label": "PR sample",
+      "value": "3",
+      "note": "Open pull requests reviewed while shaping the derivative"
+    }
+  ],
+  "signals": [
+    {
+      "name": "Operator fit",
+      "status": "strong",
+      "detail": "Reliability and security engineers need an operator board that turns fuzzing signal into release decisions, recurring defect patterns, and escalation actions."
+    },
+    {
+      "name": "Source maturity",
+      "status": "strong",
+      "detail": "Scalable fuzzing infrastructure."
+    },
+    {
+      "name": "Delivery posture",
+      "status": "ready",
+      "detail": "FastAPI app, Docker, CI, and GitHub Pages landing page included"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Source review",
+      "body": "This repo is grounded in a live upstream with current issue and pull request activity."
+    },
+    {
+      "title": "Meaningful workflow",
+      "body": "The product is framed around a real operator and a concrete business or engineering decision."
+    },
+    {
+      "title": "Production path",
+      "body": "Containerization, CI, smoke tests, and GitHub Pages support are included from the start."
+    }
+  ]
+}
